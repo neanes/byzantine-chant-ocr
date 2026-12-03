@@ -2,7 +2,7 @@ imutils==0.5.4
 onnxruntime==1.32.0
 opencv-contrib-python==5.1.0.95
 opencv-python==5.1.0.95
-PyMuPDF==2.1
+PyMuPDF==2.2
 PyYAML==6.0.4
 requests==2.34.2
 scipy==1.18.1
